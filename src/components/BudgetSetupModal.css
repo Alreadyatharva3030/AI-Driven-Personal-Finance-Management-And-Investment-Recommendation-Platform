@@ -1,0 +1,136 @@
+/* Modal overlay */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+  }
+  
+  .modal-content {
+    background: #fff;
+    border-radius: 20px;
+    padding: 2rem;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    position: relative;
+  }
+  
+  .modal-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .budget-icon {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .modal-header h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #333;
+  }
+  
+  .modal-header p {
+    margin: 0.25rem 0 0;
+    color: #666;
+    font-size: 0.95rem;
+  }
+  
+  .budget-form .form-group {
+    margin-bottom: 1.5rem;
+  }
+  
+  .budget-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #555;
+  }
+  
+  .input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .currency-symbol {
+    font-weight: 600;
+    font-size: 1rem;
+  }
+  
+  .budget-form input {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border-radius: 12px;
+    border: 2px solid #e1e8ed;
+    font-size: 1rem;
+    background: #f8f9fa;
+    transition: all 0.3s;
+  }
+  
+  .budget-form input:focus {
+    outline: none;
+    border-color: #667eea;
+    background: #fff;
+  }
+  
+  .error-text {
+    color: #ff4d4f;
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+    display: block;
+  }
+  
+  .modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+  }
+  
+  .btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+  }
+  
+  .btn-secondary {
+    background: #f8f9fa;
+    color: #333;
+    border: 2px solid #e1e8ed;
+    padding: 0.75rem 1.5rem;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  
+  .btn-secondary:hover {
+    border-color: #667eea;
+    background: #f0f4ff;
+  }
+  
+  .modal-footer {
+    margin-top: 1.5rem;
+    font-size: 0.85rem;
+    color: #666;
+    text-align: center;
+  }
+  
